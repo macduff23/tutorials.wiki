@@ -4,9 +4,9 @@ Technology advances fast. We want to stay on-pace with the rate at which HDP/HDF
 
 I want to outline a few cases for updating the tutorials for newer versions of HDP, and how to handle them.
 
-- [Tutorial is already contained within the main hdp/hdf lines](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-in-a-main-branch)
-- [Tutorial is part of an old hdp/hdf branch](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-in-an-old-branch) (i.e. `hdp-2.1`)
-- [Tutorial is brand new](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-brand-new)
+- [Tutorial is already contained within the main hdp/hdf lines](https://github.com/hortonworks/tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-in-a-main-branch)
+- [Tutorial is part of an old hdp/hdf branch](https://github.com/hortonworks/tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-in-an-old-branch) (i.e. `hdp-2.1`)
+- [Tutorial is brand new](https://github.com/hortonworks/tutorials/wiki/Guide-to-Updating-Tutorials-for-New-Versions#case-tutorial-is-brand-new)
 
 ### Case: Tutorial is in a main branch
 
