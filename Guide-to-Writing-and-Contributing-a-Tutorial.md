@@ -1,0 +1,62 @@
+In writing a tutorial we need to follow a specific format. This will ensure that the content here is great and can be used by all of the community
+
+We require at minimum these 5 sections: 
+
+- Introduction
+- Pre-Requisites
+- Concepts
+- Procedure
+- Appendix/Further Reading
+
+The tutorials themselves should all contain images within the their own `/assets/{version}/{name}` folder. If any datasets hosted on different sites are used, it should be linked in the `/data` folder.
+
+### Template
+
+See the [wiki page](https://github.com/ZacBlanco/hwx-tutorials/wiki/New-Tutorial-Template) for a sample tutorial template
+
+##  Quick Markdown Reference
+
+| Type | Markdown | Rendered |
+|:----:|:--------:|:--------:|
+|image| `![image_name](/assets/{version}/{tutorial-name}/00_image_name.png)`| {Image} |
+| bold| `**bold text**`| **bold text** |
+| italics | `_italicized_` | _italicized_ |
+
+#### Inline code
+
+Sometimes we want \`to inline our code\` to make it more readable.
+
+Sometimes we want `to inline our code` to make it more readable.
+
+Surround your code with three backticks ``` to get code blocks.
+
+```
+Sometimes we want code blocks
+```
+
+
+### Headings
+
+`# H1`
+
+# H1
+
+`# H2`
+
+## H2
+
+`### H3`
+
+### H3
+
+`##### H4`
+
+#### H4
+
+`##### H5`
+
+##### H5
+
+
+
+
