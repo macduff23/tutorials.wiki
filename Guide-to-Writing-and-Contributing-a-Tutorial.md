@@ -8,11 +8,19 @@ We require at minimum these 5 sections:
 - Procedure
 - Appendix/Further Reading
 
+However, should the tutorial be longer, or spanning multiple topics it is suggested that the tutorial be broken up into sections. The format for these files is slightly different. It is then required to have:
+
+1. A file with all major pre-requisites and an outline of the tutorial
+2. A file which goes over the major concepts
+3. Files for each lab/section in which the user will be interacting with HDP/HDF
+
+Among all files in **3**, there should also be a **Pre-Requisites** and **Outline** section as well. 
+
 The tutorials themselves should all contain images within the their own `/assets/{version}/{name}` folder. If any datasets hosted on different sites are used, it should be linked in the `/data` folder.
 
 ### Template
 
-See the [wiki page](https://github.com/ZacBlanco/hwx-tutorials/wiki/New-Tutorial-Template) for a sample tutorial template
+See the [wiki page](https://github.com/hortonworks/tutorials/wiki/New-Tutorial-Template) for a sample tutorial template
 
 ##  Quick Markdown Reference
 
