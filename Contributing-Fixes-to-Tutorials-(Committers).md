@@ -7,7 +7,7 @@ Committers have the dual role of having the responsibility commit their own chan
 Before merging a pull requests you should look over at minimum the items on this list:
 
 - Is the contribution free of typos?
-- Does it follow all of the tutorial guidelines outlined in the [Contributing Tutorials Guide](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial)?
+- Does it follow all of the tutorial guidelines outlined in the [Contributing Tutorials Guide](https://github.com/hortonworks/tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial)?
 - If it is an update of an old tutorial. Is this pull request being merged to the correct branch?
 - Has the user updated any necessary README files?
 - Are all images placed and named correctly within the `/assets` folder?
@@ -25,6 +25,6 @@ Smaller updates can be made without creating issues.
 To contribute any change you should make sure that you follow these steps:
 
 1. Is there an open issue associated with your update? Open one if there is not, create one.
-2. Make sure that your fix keeps the tutorial in line with the guidelines [here](https://github.com/ZacBlanco/hwx-tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial).
+2. Make sure that your fix keeps the tutorial in line with the guidelines [here](https://github.com/hortonworks/tutorials/wiki/Guide-to-Writing-and-Contributing-a-Tutorial).
 3. Reference the issue # in your commit message or description (**You must do this**).
 4. Once you commit the change, if the issue is not closed, **close the issue**. Make sure to **reference the commit that closed the issue**.
