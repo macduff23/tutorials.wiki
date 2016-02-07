@@ -18,7 +18,13 @@ Among all files in **3**, there should also be a **Pre-Requisites** and **Outlin
 
 The tutorials themselves should all contain images within the their own `/assets/{version}/{name}` folder. If any datasets hosted on different sites are used, it should be linked in the `/data` folder.
 
-### Template
+## Placing Tutorials Correctly
+
+- Tutorials contributed by members of Hortonworks Inc. should go under the `tutorials/hortonworks` folder.
+- Tutorials which have been contributed by companies who are partners of Hortonworks Inc should go under `tutorials/partner`
+- Tutorials contributed by other users may be placed under the `tutorials/community` section.
+
+## Template
 
 See the [wiki page](https://github.com/hortonworks/tutorials/wiki/New-Tutorial-Template) for a sample tutorial template
 
