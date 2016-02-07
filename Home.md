@@ -14,6 +14,11 @@ If you would like to contribute a tutorial, fix an issue, or update a tutorial f
 - [Guide to Importing Tutorials](https://github.com/hortonworks/tutorials/wiki/Guide-to-Importing-Tutorials)
 - [**Checklist for Contributions**](https://github.com/hortonworks/tutorials/wiki/Checklist-for-Tutorial-Updates)
 
+## Useful Info About Working with Git and GitHub
+
+If you plan to make contributions to this repository you should read this!
+
+- [Practical Guide for working with Git and GitHub](https://github.com/hortonworks/tutorials/wiki/A-Practical-Guide-to-Git-and-GitHub/)
 ## Issues with Tutorials
 
 If a tutorial doesn't seem to be working for you, or you think that it might be broken, head over to [Hortonworks Community Connection](https://community.hortonworks.com/spaces/81/sandbox-track.html?type=question) and ask a question. There are plenty of people there willing to lend a helping hand!
