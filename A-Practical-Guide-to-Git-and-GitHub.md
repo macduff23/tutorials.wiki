@@ -93,3 +93,157 @@ To exit without changing the default comment, press Esc, and then :q (for quit),
 To change the default editor to something like TextWrangler or Sublime Text, use the git config core.editor command (https://help.github.com/articles/associating-text-editors-with-git/).
 
 - Check which branch you're on and what state your files are in.  Do this often.
+
+```
+git status
+```
+
+You'll get a response that looks something like this:
+
+```
+# On branch hdp
+# Changes not staged for commit: 
+# (use "git add <file>..." to update what will be committed) 
+# (use "git checkout -- <file>..." to discard changes in working directory) 
+#
+# modified: HDP1/Installing_HDP_HMC/ch_getting_ready.xml
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+Note: Files in a directory controlled by Git have one of four states: 
+
+- **New** - A file that's in the directory controlled by Git, but Git doesn't know about it. You must let Git know you want it to be tracked by using the add command.
+- **Unstaged** - A file that has changed since the last commit, either because it is new or because it has been modified.  
+- **Staged** - A file that Git knows needs to be in the next commit 
+- **Committed** - A file that Git has incorporated into the your local repository. When all your changes have been successfully committed to your local repository, status show you this: nothing to commit, working directory clean
+
+- Start tracking a new file:
+
+```
+git add <filename>
+```
+
+- Stage and commit the files:
+
+```
+git commit -a
+```
+
+- Your chosen editor pops up for you to add an identifying message to the commit.  Be concise, but make the description useful.  You may need to know what was in this later. To skip the editor, use the -m option
+
+```
+git commit -a -m "Your identifying message"
+```
+
+Note: When fixing bugs in the docs, use the JIRA number in the message to easily identify what was being fixed and why. 
+
+- If you want to get rid of changes you have made since your last commit, discard them:  
+
+```
+git checkout <filename>
+```
+
+- If you want to keep the changes you have made, but not commit them yet:
+```
+git stash
+``` 
+
+- This sets your working directory to clean (nothing to add or commit). To get the changes back from stash:
+
+```
+git stash apply
+```
+
+- List commits with identifiers and identifying messages:
+```
+git log
+```
+
+- To revert a change you have already committed, you actually make a new commit that overwrites it:
+
+```
+git revert <the identifier for the commit you want to back out>
+```
+
+Note: You must commit, discard, or stash any changes before you go to a different branch.
+
+- Check what other branches are available in the repo:
+
+```
+git branch
+```
+
+- Tell Git to display a different branch:
+
+```
+git checkout <branch-name> <-- which you can get from git branch
+git checkout -b <branch-name> <–when it is a new branch, use -b
+```
+
+Use git status to make sure you are looking at the branch you want to be looking at before you begin editing.
+
+- Tell Git to create a new branch off the branch you are on:
+
+```
+git branch <name you want the branch to have>
+```
+
+- Tell Git to create an annotated tag for reference:
+
+```
+git -a <name you want the tag to have> -m "some identifying message"
+```
+
+-----
+
+## Making Sure Your Local Repo is Up-to-Date
+
+After you have committed your changes to your local repo, you probably want to check the remote repo to see if anyone else has made changes.  The simplest way to do this:
+
+```
+git pull
+```
+
+## Push Your Text Changes to the Remote Repository
+
+To push your locally committed changes to the remote repository, use:
+
+```
+git push <remote> <branch-name>
+```
+
+Notice the `<remote>`.  In Git you can have multiple remote repositories that you sync up with.  But there is always one that is the main repository, called the origin.  When you cloned the RTFM_Docs repository, your origin was set to github. So a simpler version of this for us is:
+
+```
+git push origin <branch-name>
+```
+
+## Push Your Branches and Tags to the Remote Repository
+
+If you have created one or more tags or branches on your local repository that you would also like to have in the remote repository, you have to push them explicitly.  The git push command does not push them automatically when you push files.  
+
+To push a tag:
+
+```
+git push origin <name-of-new-tag>
+```
+
+To push a branch:
+
+```
+git push origin <name-of-new-branch>
+```
+
+## Additional commands and options
+
+```
+git add -A
+git commit -a -m “This is the description of what I’m checking in.”
+git pull --rebase origin <the branch name>
+git push origin <the branch name>
+```
+
+The `-A` and `-a` options apply the add and commit to all changed files in all subdirectories, so you can run the add and commit from the RTFM_Docs folder without specifying file paths.
+
+The `pull --rebase origin <branchname>` command pulls the latest versions of files from trunk, and puts your changes on top of those latest versions, so you don’t have to worry about merging.
