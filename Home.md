@@ -18,7 +18,7 @@ If you would like to contribute a tutorial, fix an issue, or update a tutorial f
 
 If you plan to make contributions to this repository you should read this!
 
-- **[Practical Guide for working with Git and GitHub](https://github.com/hortonworks/tutorials/wiki/A-Practical-Guide-to-Git-and-GitHub/)**
+- **[A Practical Guide for Working with Git and GitHub](https://github.com/hortonworks/tutorials/wiki/A-Practical-Guide-to-Git-and-GitHub/)**
 
 ## Issues with Tutorials
 
