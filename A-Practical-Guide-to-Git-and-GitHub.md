@@ -8,6 +8,12 @@ We're going to assume in this article that you have at least some experience wit
 
 Whether you're on Windows, OS X, or a *nix system, you should have git installed. Windows and OS X users can get git from [http://git-scm.com/](http://git-scm.com/)
 
+Otherwise on linux (depending on your flavor) you can run something of the form:
+
+```
+sudo apt-get install git
+sudo yum install git 
+```
 
 ## Using GitHub for Git 
 
