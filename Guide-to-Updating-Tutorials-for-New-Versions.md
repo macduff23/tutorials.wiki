@@ -24,7 +24,7 @@ Congratulations! Tutorial updated!
 
 ### Case: Tutorial is in An Old Branch
 
-In this case, our procedure is similar to the above. However this time you just need to make your pull request against the main hdp/hdf branch
+In this case, our procedure is similar to the above. However this time you just need to make your pull request against the main hdp/hdf branch because we want the the updated version of the tutorial with all of the most recent ones as well.
 
 You must follow these steps below:
 
@@ -42,7 +42,7 @@ In this case, simply just create a new branch or fork for the new tutorial. Crea
 
 You should follow these steps below:
 
-1. Create an issue stating you're making a new tutorial with a brief overview
+1. Create an issue stating you're making a neew tutorial with a brief overview
 2. If you haven't created a fork/branch already do so.
 3. Create your tutorial with appropriate assets/markdown files
 4. Create a pull request against the main hdp/hdf lines
