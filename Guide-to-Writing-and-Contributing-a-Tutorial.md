@@ -4,7 +4,7 @@ We require at minimum these 5 sections:
 
 - Introduction
 - Pre-Requisites
-- Concepts
+- Background/Concepts
 - Procedure
 - Appendix/Further Reading
 
