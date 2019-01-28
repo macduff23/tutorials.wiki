@@ -1,17 +1,6 @@
----
-title: New tutorial name
-author: You, because you are writing it!
-tutorial-id: Ask for tutorial ID assignment policy.
-experience: Beginer, Intermediate, Advanced
-persona: Example (Data Scientist & Analyst)
-source: Integration Alpha
-use case: Example (Data Discovery)
-technology: Be as detailed as you can while still being accurate, for example (Apache Spark, Apache Ozone, Apache Hive with LLAP)
-release: Latest updated version for example (ferris-1.1.4)
-environment: Sandbox
-product: ferris.ai (Ask a team member before using components here, might not be ready yet)
-series: This important as it will determine where the tutorial is posted example (ferris.ai > Develop with Hadoop > Apache Spark)
----
+|Title | Author   | ID   |Level | Role   | Use Case   |Tech  | Release | Series     |
+|:----:|:--------:|:----:|:----:|:------:|:----------:|:----:|:-------:|:----------:|
+|New tutorial name|You, because you are writing it!|Ask for ID|Beginer, Intermediate, Advanced|Example (Data Scientist & Analyst)|Example (Data Discovery)|Spark, Hive)|(ferris-1.1.4)|(ferris.ai > Develop with Hadoop > Apache Spark)|
 
 # Sample Tutorial (this is the title)
 
