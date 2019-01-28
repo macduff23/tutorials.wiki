@@ -1,6 +1,6 @@
 |Title | Author   | ID   |Level | Role   | Use Case   |Tech  | Release | Series     |
 |:----:|:--------:|:----:|:----:|:------:|:----------:|:----:|:-------:|:----------:|
-|New tutorial name|You, because you are writing it!|Ask for ID|Beginer, Intermediate, Advanced|Example (Data Scientist & Analyst)|Example (Data Discovery)|Spark, Hive)|(ferris-1.1.4)|(ferris.ai > Develop with Hadoop > Apache Spark)|
+| New tutorial name | You, because you are writing it! | Ask for ID | Beginer, Intermediate, Advanced | Example (Data Scientist & Analyst) | Example (Data Discovery) | Spark, Hive | ferris-1.1.4 | ferris.ai > Develop with Hadoop > Apache Spark |
 
 # Sample Tutorial (this is the title)
 
